@@ -1,0 +1,8 @@
+{
+  "name": "Remix Battle Rush Mobile",
+  "description": "Fast-paced 50-player mobile battle royale with smooth 60 FPS performance, tactical abilities, and intense action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
